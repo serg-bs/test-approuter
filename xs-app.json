@@ -1,0 +1,23 @@
+{
+  "authenticationMethod": "route",
+  "routes": [
+    {
+      "source": "^/myapp/(.*)$",
+      "target": "$1",
+      "destination": "mybackend",
+      "csrfProtection": true
+    },
+    {
+      "source": "^/(.*)",
+      "target": "$1",
+      "localDir": "resources",
+      "authenticationType": "xsuaa"
+    },
+    {
+      "source": "^/userinfo(.*)$",
+      "target": "/userinfo",
+      "destination": "mybackend",
+      "authenticationType": "xsuaa"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "osta-approuter",
+  "version": "2509.0.0",
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node --inspect --import @swc-node/register/esm-register ./src/main.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.tools.sap/OSTA/osta-approuter.git"
+  },
+  "engines": {
+    "node": ">=22.13.0",
+    "npm": ">=10.9.2"
+  },
+  "type": "module",
+  "description": "OSTA App Router Application",
+  "devDependencies": {
+    "@commitlint/cli": "^19.8.1",
+    "@commitlint/config-conventional": "^19.8.1",
+    "@types/node": "~22.18.0",
+    "@types/sap__approuter": "^16.6.0",
+    "cross-env": "^10.0.0",
+    "eslint": "^9.34.0",
+    "eslint-plugin-perfectionist": "^4.15.0",
+    "eslint-plugin-security": "^3.0.1",
+    "husky": "^9.1.7",
+    "neostandard": "^0.12.2",
+    "typescript": "~5.9.2"
+  },
+  "dependencies": {
+    "@sap/approuter": "^20.7.1",
+    "@swc-node/register": "^1.11.1"
+  }
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - Omnichannel Sales Transfer & Audit</title>
+    <script
+      id="sap-ui-bootstrap"
+      src="https://sdk.openui5.org/resources/sap-ui-core.js"
+      data-sap-ui-theme="sap_fiori_3"
+      data-sap-ui-libs="sap.m"
+      data-sap-ui-xx-bindingSyntax="complex"
+      data-sap-ui-onInit="module:sap/ui/core/ComponentSupport"
+    ></script>
+    <style>
+        #content {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+        }
+    </style>
+  </head>
+  <body class="sapUiBody">
+    <div id="content">
+        <img
+            alt="SAP Logo"
+            src="data:image/png;base64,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"
+        >
+    </div>
+    <script>
+      sap.ui.getCore().attachInit(function () {
+        const oInput = new sap.m.Input({
+          placeholder: "Enter a subdomain.",
+          width: "100%",
+          value: localStorage.getItem("provider") || ""
+        });
+
+        const oButton = new sap.m.Button({
+          text: "Sign in",
+          type: sap.m.ButtonType.Emphasized,
+          width: "100%",
+          press: function () {
+            const provider = oInput.getValue().trim();
+            if (!provider) return;
+            
+            localStorage.setItem("provider", provider);
+            
+            const url = new URL(location.href);
+            url.hostname = `${provider}.${url.hostname}`;
+            location.href = url.href;
+          }
+        });
+
+        const oVBox = new sap.m.VBox({
+          items: [oInput, oButton],
+          alignItems: "Stretch",
+          justifyContent: "Center",
+          width: "260px"
+        });
+
+        oVBox.placeAt("content");
+      });
+    </script>
+  </body>
+</html>

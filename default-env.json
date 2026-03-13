@@ -1,0 +1,8 @@
+{
+  "destinations": [
+    {
+      "name": "mybackend",
+      "url": "http://localhost:3000"
+    }
+  ]
+}

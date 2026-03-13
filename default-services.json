@@ -1,0 +1,14 @@
+{
+  "uaa": {
+    "url" : "https://osta-dev-e2e.authentication.us21.hana.ondemand.com",
+    "clientid" : "sb-test-provider!t33945",
+    "clientsecret" : "",
+    "xsappname" : "test-provider!t33945"
+  },
+  "destinations": [
+    {
+      "name": "mybackend",
+      "url": "http://localhost:3000"
+    }
+  ]
+}
